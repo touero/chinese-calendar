@@ -1,0 +1,38 @@
+{
+  "name": "@weiensong/chinese-calendar",
+  "version": "1.0.0",
+  "description": "Determine whether a date is a workday in mainland China, respecting State Council holiday and adjusted-workday schedules",
+  "author": "weiensong",
+  "type": "module",
+  "sideEffects": false,
+  "exports": "./index.js",
+  "files": [
+    "index.js",
+    "lib",
+    "data"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/weiensong/chinese-calendar.git"
+  },
+  "homepage": "https://github.com/weiensong/chinese-calendar#readme",
+  "bugs": {
+    "url": "https://github.com/weiensong/chinese-calendar/issues"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
+  },
+  "keywords": [
+    "chinese-calendar",
+    "workday",
+    "holiday",
+    "china",
+    "中国节假日",
+    "工作日",
+    "调休"
+  ],
+  "license": "MIT"
+}
