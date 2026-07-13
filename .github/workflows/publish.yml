@@ -71,10 +71,13 @@ jobs:
         with:
           node-version: 24
           registry-url: https://npm.pkg.github.com
-          scope: "@weiensong"
+          scope: "@touero"
 
       - name: Install dependencies
         run: npm ci --registry=https://registry.npmjs.org
+
+      - name: Set GitHub Packages name
+        run: npm pkg set name=@touero/chinese-calendar
 
       - name: Publish to GitHub Packages
         run: npm publish --registry=https://npm.pkg.github.com
